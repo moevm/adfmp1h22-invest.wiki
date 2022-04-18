@@ -14,4 +14,4 @@
 5. Пользователь получает необходимую информацию и закрывает приложение
 
 # Макет
-![](https://cdn.discordapp.com/attachments/546048292639735811/965319687070154772/Component_2.png)
+![](https://cdn.discordapp.com/attachments/546048292639735811/965707093833289809/Component_123123.png)
